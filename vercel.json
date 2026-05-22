@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/recent.ts": {
+      "runtime": "edge"
+    },
+    "api/scan.ts": {
+      "runtime": "edge"
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/scan",
+      "schedule": "*/2 * * * *"
+    }
+  ]
+}
