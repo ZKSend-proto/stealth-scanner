@@ -20,3 +20,4 @@ The mirror is **read-only public data**. ECDH still happens locally in the
 wallet — the mirror never sees recipient identities.
 
 <!-- fix(scan): backoff on RPC 429 -->
+<!-- perf(scan): batch parsed-tx fetches with allSettle -->
