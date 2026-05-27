@@ -21,3 +21,4 @@ wallet — the mirror never sees recipient identities.
 
 <!-- fix(scan): backoff on RPC 429 -->
 <!-- perf(scan): batch parsed-tx fetches with allSettle -->
+<!-- fix(api): clamp limit to <= 500 -->
