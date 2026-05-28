@@ -23,3 +23,4 @@ wallet — the mirror never sees recipient identities.
 <!-- perf(scan): batch parsed-tx fetches with allSettle -->
 <!-- fix(api): clamp limit to <= 500 -->
 <!-- docs: README curl example for /recent -->
+<!-- chore: .env.example with required vars -->
