@@ -24,3 +24,4 @@ wallet — the mirror never sees recipient identities.
 <!-- fix(api): clamp limit to <= 500 -->
 <!-- docs: README curl example for /recent -->
 <!-- chore: .env.example with required vars -->
+<!-- refactor(scan): move parse to lib/parse.ts -->
