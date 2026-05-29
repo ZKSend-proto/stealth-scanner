@@ -26,3 +26,4 @@ wallet — the mirror never sees recipient identities.
 <!-- chore: .env.example with required vars -->
 <!-- refactor(scan): move parse to lib/parse.ts -->
 <!-- ci: add deploy-preview stub on PR -->
+<!-- fix(parse): handle whitespace-only memo body -->
