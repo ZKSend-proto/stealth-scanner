@@ -27,3 +27,4 @@ wallet — the mirror never sees recipient identities.
 <!-- refactor(scan): move parse to lib/parse.ts -->
 <!-- ci: add deploy-preview stub on PR -->
 <!-- fix(parse): handle whitespace-only memo body -->
+<!-- chore: bump @solana/web3.js to ^1.95.3 -->
