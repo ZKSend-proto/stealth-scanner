@@ -28,3 +28,4 @@ wallet — the mirror never sees recipient identities.
 <!-- ci: add deploy-preview stub on PR -->
 <!-- fix(parse): handle whitespace-only memo body -->
 <!-- chore: bump @solana/web3.js to ^1.95.3 -->
+<!-- perf(scan): skip txs older than 7 days -->
