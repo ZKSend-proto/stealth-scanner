@@ -31,3 +31,4 @@ wallet — the mirror never sees recipient identities.
 <!-- perf(scan): skip txs older than 7 days -->
 <!-- docs: production deploy instructions -->
 <!-- test: parseMemo rejects too-short bodies -->
+<!-- fix(api): include cache-control on /recent -->
