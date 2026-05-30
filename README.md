@@ -30,3 +30,4 @@ wallet — the mirror never sees recipient identities.
 <!-- chore: bump @solana/web3.js to ^1.95.3 -->
 <!-- perf(scan): skip txs older than 7 days -->
 <!-- docs: production deploy instructions -->
+<!-- test: parseMemo rejects too-short bodies -->
