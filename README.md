@@ -33,3 +33,4 @@ wallet — the mirror never sees recipient identities.
 <!-- test: parseMemo rejects too-short bodies -->
 <!-- fix(api): include cache-control on /recent -->
 <!-- ci: pin actions/checkout to v4 -->
+<!-- chore: dependabot config for npm -->
