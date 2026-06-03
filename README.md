@@ -35,3 +35,4 @@ wallet — the mirror never sees recipient identities.
 <!-- ci: pin actions/checkout to v4 -->
 <!-- chore: dependabot config for npm -->
 <!-- docs: threat model section in README -->
+<!-- chore: release v0.1.0 -->
