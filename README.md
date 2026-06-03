@@ -32,3 +32,4 @@ wallet — the mirror never sees recipient identities.
 <!-- docs: production deploy instructions -->
 <!-- test: parseMemo rejects too-short bodies -->
 <!-- fix(api): include cache-control on /recent -->
+<!-- ci: pin actions/checkout to v4 -->
